@@ -1,0 +1,13 @@
+# Môi trường ảo
+env/
+venv/
+__pycache__/
+
+# File chứa API Key bảo mật (CỰC KỲ QUAN TRỌNG)
+.env
+
+# Database cục bộ
+chroma_db/
+
+# Các file rác của hệ điều hành
+.DS_Store
